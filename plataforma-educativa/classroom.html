@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Plataforma Educativa — Sala</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1 id="room-title">Sala</h1>
+      <a class="back" href="index.html">⬅ Volver</a>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Unirse a la sala</h2>
+        <label>Tu nombre: <input id="student-name" placeholder="Ej: Ana" /></label>
+        <button id="join-btn">Unirse</button>
+        <div id="joined-as" class="info hidden"></div>
+      </section>
+
+      <section class="card">
+        <h2>Lista de alumnos</h2>
+        <ul id="roster" class="rooms"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Materiales</h2>
+        <ul id="materials-list" class="materials"></ul>
+        <div id="add-material" class="teacher hidden">
+          <h3>Añadir material (modo docente)</h3>
+          <input id="mat-title" placeholder="Título" />
+          <input id="mat-url" placeholder="URL o ruta (p. ej. materials/sample-material.html)" />
+          <button id="add-mat-btn">Añadir</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Prueba de ejemplo</h2>
+        <div id="quiz-area"></div>
+      </section>
+
+      <section class="card">
+        <h2>Resultados</h2>
+        <div id="results-area"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>Datos guardados localmente en el navegador.</small>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Plataforma Educativa — Salas</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>Plataforma Educativa</h1>
+      <p class="lead">Entra a una sala, accede a material y realiza pruebas (sitio estático).</p>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h2>Salas disponibles</h2>
+        <ul id="rooms-list" class="rooms"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Modo docente</h2>
+        <label class="switch"><input id="teacher-mode" type="checkbox" /> Mostrar opciones de docente</label>
+        <div id="teacher-actions" class="teacher hidden">
+          <p>Añade material a una sala desde la vista de la sala.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Acerca</h2>
+        <p>Este es un prototipo estático: la información se guarda en el navegador (localStorage).</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <small>Limitación: sin autenticación ni persistencia en servidor.</small>
+    </footer>
+
+    <script src="assets/script.js"></script>
+  </body>
+</html>
